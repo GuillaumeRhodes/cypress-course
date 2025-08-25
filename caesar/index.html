@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Chiffrement César</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Chiffrement César</h1>
+        <form id="caesar-form">
+            <label for="message">Message :</label>
+            <input type="text" id="message" name="message" required>
+            <label for="shift">Décalage :</label>
+            <input type="number" id="shift" name="shift" min="1" max="25" required>
+            <button type="submit">Chiffrer</button>
+        </form>
+        <div id="result"></div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
